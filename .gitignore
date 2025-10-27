@@ -1,0 +1,51 @@
+# --- Python environment ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# --- Jupyter notebooks ---
+.ipynb_checkpoints/
+# Optional: uncomment if you don't want rendered outputs tracked
+# *.ipynb
+
+# --- Local data ---
+*.zarr/
+*.nc
+*.h5
+*.hdf5
+*.grib
+*.grb
+*.parquet
+*.csv
+*.geojson
+*.tif
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+
+# --- Credentials / Config ---
+.env
+.env.*
+*.netrc
+.aws/
+.aws/credentials
+*.json
+*token*
+*key*
+
+# --- IDE / OS cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
